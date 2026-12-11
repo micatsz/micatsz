@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi, I'm Micaella
 
-<!--
-**micatsz/micatsz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught developer from Brazil, building products with AI. I also work as a real estate agent, so I like building things that solve real problems for real customers.
 
-Here are some ideas to get you started:
+### What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**MyMuseAI**: AI image and video generation platform. https://mymuseai.com.br
+
+**Zavvian**: marketplace for buying and selling digital businesses. https://zavvian.com
+
+### Stack
+
+JavaScript · TypeScript · Python · Luau (Roblox) · Remotion · Blender
+
+I work every day with AI coding assistants, testing and adjusting the code they produce.
+
+### Languages
+
+Portuguese (native) · English (advanced, written)
+
+### Find me
+
+LinkedIn: https://www.linkedin.com/in/micaella-soares-754162380/
