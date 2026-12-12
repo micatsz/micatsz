@@ -4,7 +4,7 @@ Self-taught developer from Brazil, building products with AI. I also work as a r
 
 ### What I'm building
 
-**MyMuseAI**: AI image and video generation platform. https://mymuseai.com.br
+**MyMuseAI**: AI companion platform with text and voice chat, conversation memory and customizable characters. https://mymuseai.com.br
 
 **Zavvian**: marketplace for buying and selling digital businesses. https://zavvian.com
 
