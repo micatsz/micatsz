@@ -20,4 +20,6 @@ Portuguese (native) · English (advanced, written)
 
 ### Find me
 
-LinkedIn: https://www.linkedin.com/in/micaella-soares-754162380/
+LinkedIn: https://www.linkedin.com/in/micaellasoares/
+
+Instagram: https://www.instagram.com/micaellamiellis/
