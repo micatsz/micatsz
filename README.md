@@ -16,7 +16,7 @@ I work every day with AI coding assistants, testing and adjusting the code they 
 
 ### Languages
 
-Portuguese (native) · English (advanced, written)
+Portuguese (native) · English (advanced)
 
 ### Find me
 
